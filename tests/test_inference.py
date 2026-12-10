@@ -28,7 +28,7 @@ def args():
 
 
 def test_dummy():
-    assert 1 + 1 == 2
+    assert 1 + 1 == 3
 
 
 def test_args_yaml_has_80_classes():
