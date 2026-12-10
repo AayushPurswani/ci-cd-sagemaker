@@ -1,0 +1,4 @@
+opencv-python-headless==4.5.5.64
+numpy<2
+PyYAML==6.0.2
+tqdm==4.67.1
